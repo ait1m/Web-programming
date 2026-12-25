@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 3 JavaScript</title>
+
+    <script src="validator.js"></script>
+
+    <style>
+        @font-face {
+            font-family: myWebFont1;
+            src: url(Mali-Regular.ttf);
+        }
+        @font-face {
+            font-family: myWebFont2;
+            src: url(ChakraPetch-Regular.ttf);
+        }
+
+        body {
+            font-family: myWebFont2;
+        }
+
+        div {
+            display: flex;
+            align-items: baseline;
+            margin-bottom: 20px;
+        }
+
+        input, textarea, select {
+            margin-left: 10px;
+        }
+
+        .error-msg {
+            color: red;
+            margin-left: 10px;
+            font-size: 15px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <form id="myForm">
+        <div>
+            <label for='FirstName'>ชื่อ :</label>
+            <input type="text" id="FirstName" name="FirstName" onblur="checkFirstName()" placeholder=" กรอกชื่อ ex. หมาก้วย"/>
+            <span id= "FirstName-err" class="error-msg"></span>
+        </div>
+
+        <div>
+            <label for='LastName'>นามสกุล :</label>
+            <input type="text" id="LastName" name="LastName" onblur="checkLastName()" placeholder=" กรอกชื่อ ex. อ้วนตุ้ย"/>
+            <span id= "LastName-err" class="error-msg"></span>
+        </div>
+
+        <div>
+            <label for='Address'>ที่อยู่ :</label>
+            <textarea cols="20" rows="3" id="Address" name="Address" onblur="checkAddress()"></textarea>
+            <span id= "Address-err" class="error-msg"></span>
+        </div>
+
+        <div>
+            <label for='Province'>จังหวัด :</label>
+            <select id="Province" name="Province" onblur="checkProvince()">
+                <option value="00" selected="selected">[เลือกจังหวัด]</option>
+                <option value="01">กรุงเทพมหานคร</option>
+                <option value="02">กระบี่</option>
+                <option value="03">กาญจนบุรี</option>
+                <option value="04">กำแพงเพชร</option>
+                <option value="05">ขอนแก่น</option>
+                <option value="06">จันทบุรี</option>
+                <option value="07">ฉะเชิงเทรา</option>
+                <option value="08">ชลบุรี</option>
+            </select>
+            <span id="Province-err" class="error-msg"></span>
+        </div>
+    </form>
+
+    <button>ส่งข้อมูล</button>
+
+
+</body>
+
+</html>
