@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 3 JavaScript</title>
+
+    <script>
+
+    </script>
+
+</head>
+
+<body>
+
+    <p id = "disp" ></p>
+    <script>
+
+        let person = {
+            name: "Alan",
+            age: 35,
+            hobby: "painting",
+            salary: 15000
+        };
+
+        let text = "Name : " + person.name 
+        + "<br> Age : " + person.age
+        + "<br> Hobby : " + person.hobby
+        + "<br> Salary : " + person.salary;
+
+        document.getElementById("disp").innerHTML = text;
+
+    </script>
+
+</body>
+
+</html>
