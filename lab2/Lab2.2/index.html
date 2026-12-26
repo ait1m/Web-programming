@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        .center {
+            display: flex;
+            justify-content: center;
+        }
+
+        .bar {
+            width: 250px;
+            height: 30px;
+            background-color: #ddd;
+            border-radius: 20px;
+        }
+
+        .green {
+            width: 220px;
+            height: 30px;
+            background-color: #48b230;
+            border-radius: 20px;
+        }
+        .sky {
+            width: 170px;
+            height: 30px;
+            background-color: #2494e9;
+            border-radius: 20px;
+        }
+        .yellow {
+            width: 250px;
+            height: 30px;
+            background-color: #fdcd0e;
+            border-radius: 20px;
+        }
+        .purple {
+            width: 140px;
+            height: 30px;
+            background-color: #9a1db0;
+            border-radius: 20px;
+        }
+        .red {
+            width: 230px;
+            height: 30px;
+            background-color: #ea3030;
+            border-radius: 20px;
+        }
+        .greenblue {
+            width: 130px;
+            height: 30px;
+            background-color: #1f8978;
+            border-radius: 20px;
+        }
+        .blue {
+            width: 200px;
+            height: 30px;
+            background-color: #3039b2;
+            border-radius: 20px;
+        }
+        .orange {
+            width: 240px;
+            height: 30px;
+            background-color: #ff8811;
+            border-radius: 20px;
+        }
+        .pink {
+            width: 120px;
+            height: 30px;
+            background-color: #ff4ec7;
+            border-radius: 20px;
+        }
+        .brown {
+            width: 185px;
+            height: 30px;
+            background-color: #8a4800;
+            border-radius: 20px;
+        }
+        
+        .sale {
+            color: black;
+            display: flex;
+            justify-content: center;
+        }
+
+        h1 {
+            font-family: "Google Sans", sans-serif;
+            display: flex;
+            justify-content: center;
+            color: black;
+        }
+
+        p {
+            font-family: "Google Sans", sans-serif;
+            font-weight: 1000;
+            display: flex;
+            justify-content: end;
+            align-items: center;
+            color: #ffff;
+            height: 30px;
+            margin: 0 10px 0 0;
+        }
+
+        td {
+            font-family: "Google Sans", sans-serif;
+        }
+
+        th {
+            color: #ffff;
+            padding: 15px;
+        }
+
+        thead {
+            background-color: #2575e4;
+        }
+
+        .graph {
+            padding: 10px 10px; 
+            text-align: center;
+        }
+
+        .hname {
+            width: 250px;
+        }
+
+        td,
+        th {
+            border: 1px solid #ddd;
+            padding-left: 10px;
+        }
+
+
+        table {
+            border-collapse: collapse;
+        }
+        
+    </style>
+</head>
+<body>
+    <h1>รายงานยอดขายอุปกรณ์คอมพิวเตอร์</h1>
+    <div class="center">
+        <table>
+            <thead>
+                <tr>
+                    <th class="hname">อุปกรณ์คอมพิวเตอร์</th>
+                    <th>ยอดขาย (ชิ้น)</th>
+                    <th>กราฟแท่ง</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>เมาส์ (Mouse)</td>
+                    <td><p class="sale">120</p></td>
+                    <td class="graph">
+                        <div class="bar">
+                            <div class="green">
+                                <p>120</p>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>คีย์บอร์ด (Keyboard)</td>
+                    <td><p class="sale">95</p></td>
+                    <td class="graph">
+                        <div class="bar">
+                            <div class="sky">
+                                <p>95</p>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>จอภาพ (Monitor)</td>
+                    <td><p class="sale">150</p></td>
+                    <td class="graph">
+                        <div class="bar">
+                            <div class="yellow">
+                                <p>150</p>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>เครื่องพิมพ์ (Printer)</td>
+                    <td><p class="sale">80</p></td>
+                    <td class="graph">
+                        <div class="bar">
+                            <div class="purple">
+                                <p>80</p>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>หูฟัง (Headset)</td>
+                    <td><p class="sale">130</p></td>
+                    <td class="graph">
+                        <div class="bar">
+                            <div class="red">
+                                <p>130</p>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>เว็บแคม (Webcam)</td>
+                    <td><p class="sale">70</p></td>
+                    <td class="graph">
+                        <div class="bar">
+                            <div class="greenblue">
+                                <p>70</p>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>ลำโพง (Speaker)</td>
+                    <td><p class="sale">110</p></td>
+                    <td class="graph">
+                        <div class="bar">
+                            <div class="blue">
+                                <p>110</p>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>พาวเวอร์แบงก์ (Power Bank)</td>
+                    <td><p class="sale">140</p></td>
+                    <td class="graph">
+                        <div class="bar">
+                            <div class="orange">
+                                <p>140</p>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>แฟลชไดรฟ์ (Flash Drive)</td>
+                    <td><p class="sale">60</p></td>
+                    <td class="graph">
+                        <div class="bar">
+                            <div class="pink">
+                                <p>60</p>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>เคส (Case)</td>
+                    <td><p class="sale">100</p></td>
+                    <td class="graph">
+                        <div class="bar">
+                            <div class="brown">
+                                <p>100</p>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
